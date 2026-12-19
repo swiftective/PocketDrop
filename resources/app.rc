@@ -1,0 +1,28 @@
+1 24 "app.manifest"
+1 ICON "app.ico"
+2 ICON "link.ico"
+1 VERSIONINFO
+ FILEVERSION 1,2,0,0
+ PRODUCTVERSION 1,2,0,0
+ FILEOS 0x40004
+ FILETYPE 1
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040904B0"
+  BEGIN
+   VALUE "FileDescription", "PocketDrop file transfer"
+   VALUE "FileVersion", "1.2.0"
+   VALUE "InternalName", "PocketDrop"
+   VALUE "ProductName", "PocketDrop"
+   VALUE "ProductVersion", "1.2.0"
+   VALUE "OriginalFilename", "PocketDrop.exe"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x409, 1200
+ END
+END
+
+

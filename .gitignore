@@ -1,0 +1,25 @@
+# Local builds and temporary resource compiler files
+*.exe
+*.test
+*.pdb
+*.obj
+*.res
+*.zip
+/dist/
+
+# Local devices, test transfers and secrets
+device.dat
+identity-*.tmp
+*.part
+*.key
+*.pem
+*.pfx
+.env
+/test-data/
+/test-inbox/
+
+# Machine-specific settings
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
