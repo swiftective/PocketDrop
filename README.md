@@ -47,3 +47,7 @@ The application uses UDP 1716 for discovery and chooses TCP ports in 1716–1764
 - [KDE Connect protocol reference](https://github.com/KDE/kdeconnect-meta/blob/work/protocol-schemas/protocol.md)
 - [KDE Connect Android implementation](https://github.com/KDE/kdeconnect-android/tree/master/src/main/java/org/kde/kdeconnect)
 - [Microsoft guidance on Windows Firewall](https://support.microsoft.com/en-us/windows/security/firewall/risks-of-allowing-apps-through-windows-firewall)
+
+## License
+
+[MIT License](LICENSE) © 2026 swiftective
